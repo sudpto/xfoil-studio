@@ -1,0 +1,7 @@
+core/build/
+xfoil_studio/lib/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+build/
+dist/
